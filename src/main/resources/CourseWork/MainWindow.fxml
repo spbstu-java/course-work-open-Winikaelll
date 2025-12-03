@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<TabPane prefHeight="800.0" prefWidth="1000.0" tabClosingPolicy="UNAVAILABLE"
+         xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml/1"
+         fx:controller="org.CourseWork.MainWindowController"
+         style="-fx-background-color: #2b2b2b;">
+
+    <tabs>
+
+        <Tab text="Лабораторная 1">
+            <content>
+                <BorderPane style="-fx-padding: 12;">
+                    <left>
+                        <VBox spacing="10.0" prefWidth="320.0">
+                            <Label text="Информация:" style="-fx-text-fill: #e0e0e0;"/>
+                            <TextArea fx:id="lab1Info" editable="false" prefHeight="140.0"
+                                      style="-fx-control-inner-background: #3c3f41; -fx-text-fill: #e0e0e0;"/>
+                            <Label text="Ввод:" style="-fx-text-fill: #e0e0e0;"/>
+                            <TextField fx:id="lab1Input" text="InputUrName"
+                                       style="-fx-background-color: #3c3f41; -fx-text-fill: #e0e0e0;"/>
+                            <HBox spacing="8.0" alignment="TOP_RIGHT">
+                                <Button onAction="#startLab1" text="Запустить"
+                                        style="-fx-background-color:#4a90e2; -fx-text-fill: #ffffff;"/>
+                                <Button onAction="#clearOutputForLab1" text="Очистить"
+                                        style="-fx-background-color:#666; -fx-text-fill: #ffffff;"/>
+                            </HBox>
+                        </VBox>
+                    </left>
+
+                    <center>
+                        <VBox spacing="8.0">
+                            <Label text="Вывод:" style="-fx-text-fill: #e0e0e0;"/>
+                            <TextArea fx:id="lab1Output" editable="false" VBox.vgrow="ALWAYS"
+                                      style="-fx-control-inner-background: #242526; -fx-text-fill: #e0e0e0;"/>
+                        </VBox>
+                    </center>
+                </BorderPane>
+            </content>
+        </Tab>
+
+        <Tab text="Лабораторная 2">
+            <content>
+                <BorderPane style="-fx-padding: 12;">
+                    <left>
+                        <VBox spacing="10.0" prefWidth="320.0">
+                            <Label text="Информация:" style="-fx-text-fill: #e0e0e0;"/>
+                            <TextArea fx:id="lab2Info" editable="false" prefHeight="200.0"
+                                      style="-fx-control-inner-background: #3c3f41; -fx-text-fill: #e0e0e0;"/>
+                            <HBox spacing="8.0" alignment="TOP_RIGHT">
+                                <Button onAction="#startLab2" text="Запустить"
+                                        style="-fx-background-color:#4a90e2; -fx-text-fill: #ffffff;"/>
+                                <Button onAction="#clearOutputForLab2" text="Очистить"
+                                        style="-fx-background-color:#666; -fx-text-fill: #ffffff;"/>
+                            </HBox>
+                        </VBox>
+                    </left>
+
+                    <center>
+                        <VBox spacing="8.0">
+                            <Label text="Вывод:" style="-fx-text-fill: #e0e0e0;"/>
+                            <TextArea fx:id="lab2Output" editable="false" VBox.vgrow="ALWAYS"
+                                      style="-fx-control-inner-background: #242526; -fx-text-fill: #e0e0e0;"/>
+                        </VBox>
+                    </center>
+                </BorderPane>
+            </content>
+        </Tab>
+
+        <Tab text="Лабораторная 3">
+            <content>
+                <BorderPane style="-fx-padding: 12;">
+                    <left>
+                        <VBox spacing="12.0" prefWidth="360.0">
+                            <Label text="Пути к словарям:" style="-fx-text-fill: #e0e0e0;"/>
+                            <TextArea fx:id="lab3DictionariesList" prefRowCount="6"
+                                      style="-fx-control-inner-background: #3c3f41; -fx-text-fill: #e0e0e0;">
+                                ./labs-open-Winikaelll/src/main/resources/lab3/lexicon.txt
+                            </TextArea>
+                            <Label text="Ввод для одноразового перевода:" style="-fx-text-fill: #e0e0e0;"/>
+                            <TextArea fx:id="lab3Input" prefHeight="80.0"
+                                      text="dog look to the window, cat look forward"
+                                      style="-fx-control-inner-background: #3c3f41; -fx-text-fill: #e0e0e0;"/>
+                            <HBox spacing="8.0" alignment="TOP_RIGHT">
+                                <Button onAction="#startLab3" text="Запустить"
+                                        style="-fx-background-color:#4a90e2; -fx-text-fill: #ffffff;"/>
+                                <Button onAction="#clearOutputForLab3" text="Очистить"
+                                        style="-fx-background-color:#666; -fx-text-fill: #ffffff;"/>
+                            </HBox>
+                        </VBox>
+                    </left>
+
+                    <center>
+                        <VBox spacing="8.0">
+                            <Label text="Информация:" style="-fx-text-fill: #e0e0e0;"/>
+                            <TextArea fx:id="lab3Info" editable="false" prefHeight="60.0"
+                                      style="-fx-control-inner-background: #3c3f41; -fx-text-fill: #e0e0e0;"/>
+                            <Label text="Вывод:" style="-fx-text-fill: #e0e0e0;"/>
+                            <TextArea fx:id="lab3Output" editable="false" VBox.vgrow="ALWAYS"
+                                      style="-fx-control-inner-background: #242526; -fx-text-fill: #e0e0e0;"/>
+                        </VBox>
+                    </center>
+                </BorderPane>
+            </content>
+        </Tab>
+
+        <Tab text="Лабораторная 4">
+            <content>
+                <BorderPane style="-fx-padding: 12;">
+                    <left>
+                        <VBox spacing="10.0" prefWidth="360.0">
+                            <Label text="Информация:" style="-fx-text-fill: #e0e0e0;"/>
+                            <TextArea fx:id="lab4Info" editable="false" prefHeight="80.0"
+                                      style="-fx-control-inner-background: #3c3f41; -fx-text-fill: #e0e0e0;"/>
+
+                            <Label text="Среднее списка целых чисел:" style="-fx-text-fill: #e0e0e0;"/>
+                            <TextField fx:id="lab4InputAverageOfList" text="123,456,789,1012,2130,3214"
+                                       style="-fx-background-color: #3c3f41; -fx-text-fill: #e0e0e0;"/>
+
+                            <Label text="Преобразовать строки в верхний регистр и добавить префикс:"
+                                   style="-fx-text-fill: #e0e0e0;"/>
+                            <TextField fx:id="lab4InputTransformedStrings"
+                                       text="nice, wrong, byte, finger, green, awesome"
+                                       style="-fx-background-color: #3c3f41; -fx-text-fill: #e0e0e0;"/>
+
+                            <Label text="Уникальные квадраты значений:" style="-fx-text-fill: #e0e0e0;"/>
+                            <TextField fx:id="lab4InputUniqueSquares" text="31, 28, 28, 27, 29, 29, 123"
+                                       style="-fx-background-color: #3c3f41; -fx-text-fill: #e0e0e0;"/>
+
+                            <Label text="Последний элемент или исключение:" style="-fx-text-fill: #e0e0e0;"/>
+                            <TextField fx:id="lab4InputLastElement" text="AAA, BBB, CCC, EEE, FFF"
+                                       style="-fx-background-color: #3c3f41; -fx-text-fill: #e0e0e0;"/>
+
+                            <Label text="Сумма чётных чисел:" style="-fx-text-fill: #e0e0e0;"/>
+                            <TextField fx:id="lab4InputSumOfEvenNumbers" text="100, 101, 200, 201, 300, 301"
+                                       style="-fx-background-color: #3c3f41; -fx-text-fill: #e0e0e0;"/>
+
+                            <Label text="Преобразовать строки в карту (первый символ - ключ):"
+                                   style="-fx-text-fill: #e0e0e0;"/>
+                            <TextField fx:id="lab4InputConvertedMap"
+                                       text="anime, argument, bite, byte, bear, candy, cool, fear, fog"
+                                       style="-fx-background-color: #3c3f41; -fx-text-fill: #e0e0e0;"/>
+
+                            <HBox spacing="8.0" alignment="TOP_RIGHT">
+                                <Button onAction="#startLab4" text="Запустить"
+                                        style="-fx-background-color:#4a90e2; -fx-text-fill: #ffffff;"/>
+                                <Button onAction="#clearOutputForLab4" text="Очистить"
+                                        style="-fx-background-color:#666; -fx-text-fill: #ffffff;"/>
+                            </HBox>
+                        </VBox>
+                    </left>
+
+                    <center>
+                        <VBox spacing="8.0">
+                            <Label text="Вывод:" style="-fx-text-fill: #e0e0e0;"/>
+                            <TextArea fx:id="lab4Output" editable="false" VBox.vgrow="ALWAYS"
+                                      style="-fx-control-inner-background: #242526; -fx-text-fill: #e0e0e0;"/>
+                        </VBox>
+                    </center>
+                </BorderPane>
+            </content>
+        </Tab>
+
+    </tabs>
+</TabPane>
